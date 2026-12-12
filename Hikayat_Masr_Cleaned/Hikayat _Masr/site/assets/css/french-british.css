@@ -1,0 +1,305 @@
+:root {
+  --limestone: #efebe2;
+  --sand: #e2dacb;
+  --paper: #f7f4ec;
+  --nile: #4b4339;
+  --nile-deep: #2b2620;
+  --lapis: #26231e;
+  --night: #171512;
+  --ochre: #4d4133;
+  --crimson: #7d2e22;
+  --gold: #9e7b46;
+  --gold-deep: #6b5129;
+  --gold-light: #d8c094;
+  --ink: #1f1c18;
+  --muted: #564f46;
+  --line: rgb(75 67 57 / 0.22);
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.7) inset, 0 14px 30px -16px rgb(23 21 18 / 0.28);
+  --newsprint-lines: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='none' stroke='%234B4339' stroke-opacity='.06'%3E%3Cpath d='M0 16h64M0 32h64M0 48h64M0 64h64'/%3E%3C/svg%3E");
+}
+.site-header {
+  background: linear-gradient(180deg, #211e1a, #171512);
+}
+.site-header::after {
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.subnav {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.subnav a {
+  color: var(--nile-deep);
+}
+.subnav a:hover,
+.subnav a:focus-visible {
+  color: var(--crimson);
+  border-color: var(--gold);
+}
+.hero {
+  background: var(--night);
+}
+.hero-photo {
+  background: linear-gradient(160deg, var(--nile-deep), var(--night));
+}
+.hero-photo img {
+  object-position: 50% 35%;
+  filter: sepia(18%) contrast(1.04);
+}
+.hero-photo::after {
+  background: linear-gradient( 180deg, rgb(23 21 18 / 0.7) 0%, rgb(23 21 18 / 0.6) 40%, rgb(23 21 18 / 0.9) 75%, rgb(23 21 18 / 0.97) 100% );
+}
+.hero::after {
+  background: repeating-linear-gradient( 90deg, var(--gold-deep) 0 18px, transparent 18px 24px ), var(--night);
+  height: 6px;
+}
+.stats {
+  background: rgb(23 21 18 / 0.8);
+  border-color: rgb(216 192 148 / 0.4);
+}
+.pattern {
+  background: var(--newsprint-lines), var(--limestone);
+}
+.sand {
+  background: linear-gradient(180deg, #e7e0d2, #dcd3c1);
+}
+.card,
+.block {
+  background: linear-gradient(180deg, #fbf9f4, var(--paper));
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--nile-deep);
+  box-shadow: var(--shadow);
+}
+.card:hover {
+  box-shadow: 0 0 0 1px var(--gold), 0 22px 42px -18px rgb(23 21 18 / 0.35);
+}
+.media {
+  background: #d5ccbc;
+  border-bottom: 2px solid var(--gold);
+}
+.media img {
+  filter: sepia(12%) contrast(1.03);
+}
+.badge {
+  background: var(--nile-deep);
+  border: 1px solid var(--gold-deep);
+  color: var(--gold-light);
+}
+.rule::after {
+  background: var(--nile-deep);
+}
+.info {
+  background: linear-gradient(160deg, #2b2620, #191612);
+  border: 1px solid rgb(216 192 148 / 0.28);
+  border-top: 4px solid var(--gold);
+}
+.chapter {
+  background: linear-gradient(160deg, #352f27, #24201a 60%, #171512);
+  border-block: 3px double var(--gold);
+}
+.chapter::before,
+.chapter::after {
+  display: none;
+}
+.chapter.british {
+  background: linear-gradient(160deg, #2e2923, #1e1b17 60%, #14120f);
+}
+.transition {
+  background: linear-gradient(180deg, #26221d, #1a1713);
+  border-block: 2px solid var(--gold-deep);
+}
+.transition .kicker {
+  color: var(--gold-light);
+}
+.transition .lead {
+  max-width: 48rem;
+  color: #e6dfd2;
+}
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.steps article {
+  padding: 1.4rem;
+  border: 1px solid rgb(216 192 148 / 0.28);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--r);
+  background: rgb(255 255 255 / 0.05);
+}
+.steps time {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--gold-light);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.steps h3 {
+  margin-bottom: 0.4rem;
+  color: #fff;
+  font-size: 1.3rem;
+}
+.steps p {
+  margin: 0;
+  font-size: 0.97rem;
+  color: #dfd8cb;
+}
+.milestone {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+  background: linear-gradient(180deg, #28231d, #1c1915);
+  color: #f4efe6;
+  border-block: 2px solid var(--gold-deep);
+}
+.milestone .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+  align-items: center;
+}
+.milestone .kicker {
+  color: var(--gold-light);
+  margin-bottom: 0.35rem;
+}
+.milestone h2 {
+  color: #fff;
+  font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+  margin-bottom: 0.5rem;
+}
+.milestone p {
+  margin: 0;
+  color: #dcd4c6;
+}
+.milestone-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+.milestone-points li {
+  padding: 0.65rem 1rem;
+  border-inline-start: 3px solid var(--gold);
+  background: rgb(255 255 255 / 0.05);
+  border-radius: 0 var(--r) var(--r) 0;
+  font-size: 0.95rem;
+  color: #eee8dc;
+}
+.milestone-points strong {
+  color: var(--gold-light);
+}
+.occ-section {
+  padding-block: clamp(3rem, 6vw, 4.75rem);
+}
+.occ-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 2.25rem 2.75rem;
+  align-items: center;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--nile-deep);
+  border-radius: var(--r);
+  padding: clamp(1.4rem, 3vw, 2.25rem);
+  box-shadow: var(--shadow);
+}
+.occ-feature.reverse .occ-media {
+  order: 2;
+}
+.occ-media {
+  margin: 0;
+  background: #d8d0c1;
+  border: 1px solid var(--gold-deep);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px -16px rgb(23 21 18 / 0.45);
+}
+.occ-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 22%;
+  filter: sepia(15%) contrast(1.04);
+}
+.occ-media.portrait img {
+  aspect-ratio: 4 / 4.4;
+  object-position: 50% 15%;
+}
+.occ-media figcaption {
+  padding: 0.7rem 1rem;
+  background: #231f1a;
+  color: #e6dfd2;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  border-top: 2px solid var(--gold);
+}
+.occ-copy .badge {
+  margin-bottom: 0.75rem;
+  display: inline-block;
+}
+.occ-copy h3 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  color: var(--nile-deep);
+  margin-bottom: 0.85rem;
+}
+.occ-copy p {
+  color: var(--ink);
+  margin-bottom: 0.9rem;
+}
+.occ-copy p:last-child {
+  margin-bottom: 0;
+}
+.occ-note {
+  margin-top: 1.1rem;
+  padding: 0.85rem 1.1rem;
+  background: var(--sand);
+  border-inline-start: 4px solid var(--crimson);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: var(--nile-deep);
+}
+.occ-pair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+  margin-top: 2.25rem;
+}
+.occ-pair .card .body {
+  padding: 1.5rem 1.65rem;
+}
+.card .media {
+  aspect-ratio: 16 / 10;
+}
+.card .badge {
+  align-self: flex-start;
+}
+.fb-closing {
+  padding-bottom: clamp(3.5rem, 8vw, 6.5rem);
+}
+.fb-closing .lead {
+  max-width: 46rem;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+}
+.site-footer {
+  background: linear-gradient(180deg, #211d18, var(--night));
+  border-top: 2px solid var(--gold-deep);
+}
+@media (max-width: 960px) {
+  .milestone .wrap,
+  .occ-feature,
+  .occ-pair {
+    grid-template-columns: 1fr;
+  }
+  .occ-feature.reverse .occ-media {
+    order: 0;
+  }
+}
+.occ-feature.no-media {
+  grid-template-columns: 1fr;
+}
+.chapter#french {
+  background: linear-gradient( 160deg, rgb(23 21 18 / 0.78), rgb(36 32 26 / 0.62) 60%, rgb(23 21 18 / 0.82) ), url(../images/french-british/campaign.jpg) center / cover no-repeat;
+}
+.chapter#british {
+  background: linear-gradient( 160deg, rgb(20 18 15 / 0.8), rgb(30 27 23 / 0.66) 60%, rgb(20 18 15 / 0.85) ), url(../images/french-british/occupation.jpg) center / cover no-repeat;
+}

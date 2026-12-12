@@ -1,0 +1,270 @@
+:root {
+  --limestone: #f5efe6;
+  --sand: #e8dccb;
+  --paper: #fcf9f4;
+  --nile: #7c2b21;
+  --nile-deep: #561b14;
+  --lapis: #2b221e;
+  --night: #1d1613;
+  --ochre: #633422;
+  --crimson: #8f261b;
+  --gold: #bc8d2c;
+  --gold-deep: #7f5a12;
+  --gold-light: #e5c67e;
+  --teal: #144a50;
+  --ink: #241c18;
+  --muted: #5c4e46;
+  --line: rgb(124 43 33 / 0.18);
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.65) inset, 0 14px 32px -14px rgb(43 34 30 / 0.28);
+  --ablaq-geo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' fill='none' stroke='%237C2B21' stroke-opacity='.09'%3E%3Cpath d='M42 4l38 38-38 38L4 42z'/%3E%3Cpath d='M42 18l24 24-24 24-24-24z'/%3E%3C/svg%3E");
+}
+.site-header {
+  background: linear-gradient(180deg, #2a1d19, #1d1411);
+}
+.site-header::after {
+  background: var(--star) repeat-x center / auto 6px, linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.subnav a {
+  color: var(--nile-deep);
+}
+.subnav a:hover,
+.subnav a:focus-visible {
+  color: var(--crimson);
+  border-color: var(--gold);
+}
+.hero {
+  background: var(--night);
+}
+.hero-photo {
+  background: linear-gradient(160deg, var(--nile-deep), var(--night));
+}
+.hero-photo::after {
+  background: linear-gradient( 180deg, rgb(86 27 20 / 0.5) 0%, rgb(43 34 30 / 0.18) 38%, rgb(29 22 19 / 0.66) 68%, rgb(22 16 14 / 0.96) 100% );
+}
+.stats {
+  background: rgb(29 22 19 / 0.78);
+  border-color: rgb(229 198 126 / 0.42);
+}
+.pattern {
+  background: var(--ablaq-geo), var(--limestone);
+}
+.sand {
+  background: linear-gradient(180deg, #ede1cf, #e2d2bb);
+}
+.card,
+.block,
+.wide {
+  background: linear-gradient(180deg, #fffdf9, var(--paper));
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--nile);
+  box-shadow: var(--shadow);
+}
+.card:hover {
+  box-shadow: 0 0 0 1px var(--gold), 0 22px 44px -18px rgb(43 34 30 / 0.36);
+}
+.media {
+  background: linear-gradient(160deg, #e2d3bc, #cfb999);
+  border-bottom: 3px solid var(--gold);
+}
+.badge {
+  background: linear-gradient(180deg, var(--nile), var(--nile-deep));
+  border: 1px solid var(--nile-deep);
+  color: #fff;
+}
+.rule::after {
+  background: var(--nile);
+}
+.chapter {
+  background: var(--star), linear-gradient(160deg, #6b241c, #491712 60%, #2a1210);
+}
+.transition {
+  background: linear-gradient( 160deg, #4a1712 0%, #2b1a18 38%, #0f3a3f 70%, #0b2b30 100% );
+  border-block: 2px solid var(--gold);
+}
+.transition .shift .before {
+  background: linear-gradient( 160deg, rgb(139 45 31 / 0.55), rgb(74 23 18 / 0.55) );
+  border-color: rgb(235 207 124 / 0.45);
+}
+.transition .shift .after {
+  background: linear-gradient( 160deg, rgb(18 71 77 / 0.75), rgb(11 43 48 / 0.75) );
+  border-color: var(--gold);
+}
+.transition .shift h3 {
+  color: var(--gold-light);
+}
+.transition .shift p {
+  color: #f6efe0;
+}
+.transition .note {
+  border-inline-start-color: var(--gold);
+  color: #f1eadb;
+}
+#gallery .trio {
+  grid-template-columns: repeat(2, 1fr);
+}
+.keyline li {
+  background: var(--nile-deep);
+}
+.keyline .o {
+  background: var(--teal);
+}
+.keyline .t {
+  background: #3b261c;
+}
+.battles {
+  grid-template-columns: repeat(2, 1fr);
+}
+.monuments {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+}
+.conflicts {
+  grid-template-columns: repeat(2, 1fr);
+}
+.achievements {
+  grid-template-columns: repeat(4, 1fr);
+}
+.battle,
+.monument {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.highlight {
+  margin: 0;
+  display: inline-block;
+  background: var(--ivory);
+  border: 1px dashed var(--crimson);
+  color: var(--crimson);
+  padding: 0.2rem 0.9rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+.ach {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  background: var(--sand);
+}
+.ach svg {
+  width: 74px;
+  height: 74px;
+  padding: 13px;
+  margin: 0 auto 1rem;
+  display: block;
+  background: var(--nile-deep);
+  border-radius: 50%;
+  fill: none;
+  stroke: var(--gold-light);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  transition: background-color 0.3s, stroke 0.3s;
+}
+.ach:hover svg {
+  background: var(--gold);
+  stroke: var(--ink);
+}
+.chapter.ott {
+  background: var(--teal) var(--tile);
+  clip-path: polygon(0 38px, 50% 0, 100% 38px, 100% 100%, 0 100%);
+  border-top: 0;
+  padding-top: calc(var(--s6) + 20px);
+}
+#ottomonuments .media {
+  padding: var(--s3) var(--s3) 0;
+  background: var(--teal) var(--tile);
+}
+#ottomonuments .media img {
+  border-radius: 50% 50% 0 0 / 38% 38% 0 0;
+  aspect-ratio: 4/3.4;
+}
+.arch {
+  margin: 0;
+  padding: var(--s2);
+  border: 2px solid var(--teal);
+  border-radius: 50% 50% 4px 4px / 28% 28% 4px 4px;
+  text-align: center;
+}
+.arch img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50% 50% 0 0 / 28% 28% 0 0;
+  background: var(--ivory);
+}
+.trio {
+  grid-template-columns: repeat(3, 1fr);
+}
+.pair .card,
+.trio > .card {
+  padding: var(--s4);
+}
+.sub {
+  text-align: center;
+  font-size: var(--t2);
+  margin: var(--s5) 0 var(--s3);
+  font-family: Amiri, serif;
+}
+.plate {
+  margin: 0;
+  background: var(--ivory);
+  border: 1px solid var(--gold);
+  padding: var(--s2);
+}
+.plate img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: contain;
+  background: #fff;
+}
+.plate figcaption {
+  padding-top: var(--s2);
+  font-size: 0.88rem;
+}
+.center {
+  text-align: center;
+  margin-top: var(--s5);
+  margin-bottom: 0;
+}
+.ott-surface {
+  background: #e5ece8;
+}
+.ott-pattern {
+  background: #f2f6f4 var(--tile);
+}
+.ott-surface .rule::after,
+.ott-pattern .rule::after {
+  background: var(--teal);
+  border-radius: 50% 50% 0 50%;
+  transform: rotate(225deg);
+}
+.ott-surface .card,
+.ott-pattern .card {
+  border-top: 5px solid var(--teal);
+}
+.site-footer {
+  background: var(--star) repeat-x top / auto 10px, linear-gradient(180deg, #271b17, var(--night));
+  border-top: 1px solid var(--gold);
+}
+@media (max-width: 1000px) {
+  .achievements {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .trio {
+    grid-template-columns: 1fr;
+  }
+  .arch {
+    max-width: 420px;
+    width: 100%;
+    justify-self: center;
+  }
+}
+@media (max-width: 720px) {
+  .battles,
+  .conflicts,
+  .achievements {
+    grid-template-columns: 1fr;
+  }
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}

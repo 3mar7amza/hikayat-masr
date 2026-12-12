@@ -1,0 +1,270 @@
+:root {
+  --limestone: #f1f6f3;
+  --sand: #dceae4;
+  --paper: #fafdfb;
+  --nile: #0e7474;
+  --nile-deep: #074c4e;
+  --lapis: #0a3c3a;
+  --night: #062424;
+  --ochre: #0f5650;
+  --crimson: #964129;
+  --gold: #c69c38;
+  --gold-deep: #876314;
+  --gold-light: #e8d288;
+  --ink: #172422;
+  --muted: #455956;
+  --line: rgb(14 116 116 / 0.18);
+  --shadow: 0 1px 0 rgb(255 255 255 / 0.7) inset, 0 14px 32px -14px rgb(7 76 78 / 0.22);
+  --islamic-geo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' fill='none' stroke='%230E7474' stroke-opacity='.11'%3E%3Cpath d='M48 6l12 30 30 12-30 12-12 30-12-30-30-12 30-12z'/%3E%3Ccircle cx='48' cy='48' r='16'/%3E%3Cpath d='M0 0l18 18M96 0L78 18M0 96l18-18M96 96L78 18'/%3E%3C/svg%3E");
+}
+.site-header {
+  background: linear-gradient(180deg, #093534, #062424);
+}
+.site-header::after {
+  background: var(--tile) repeat-x center / auto 8px, linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.subnav {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.subnav a {
+  color: var(--nile-deep);
+}
+.subnav a:hover,
+.subnav a:focus-visible {
+  color: var(--crimson);
+  border-color: var(--nile);
+}
+.hero {
+  background: var(--night);
+}
+.hero-photo {
+  background: linear-gradient(160deg, var(--nile-deep), var(--night));
+}
+.hero-photo::after {
+  background: linear-gradient( 180deg, rgb(7 76 78 / 0.55) 0%, rgb(14 116 116 / 0.14) 38%, rgb(6 36 36 / 0.65) 70%, rgb(6 36 36 / 0.96) 100% );
+}
+.hero::after {
+  background: var(--tile) repeat-x center/auto 14px, var(--night);
+  border-top: 1px solid var(--gold);
+}
+.stats {
+  background: rgb(6 36 36 / 0.78);
+  border-color: rgb(232 210 136 / 0.4);
+}
+.hero-ar {
+  margin: 1rem 0 0;
+  font: 700 2rem/1.4 Amiri, serif;
+  color: var(--gold-light);
+  direction: rtl;
+  text-align: left;
+}
+.pattern {
+  background: var(--islamic-geo), var(--limestone);
+}
+.sand {
+  background: linear-gradient(180deg, #e1efe9, #d4e6de);
+}
+.card,
+.wide {
+  background: linear-gradient(180deg, #ffffff, var(--paper));
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--nile);
+  box-shadow: var(--shadow);
+}
+.card:hover {
+  box-shadow: 0 0 0 1px var(--nile), 0 22px 44px -18px rgb(7 76 78 / 0.3);
+}
+.media {
+  background: linear-gradient(160deg, #cbe0d8, #b2d1c6);
+  border-bottom: 3px solid var(--gold);
+}
+.badge {
+  background: linear-gradient(180deg, #128585, var(--nile-deep));
+  border: 1px solid var(--nile-deep);
+  color: #fff;
+}
+.rule::after {
+  background: var(--nile);
+}
+.stats.four {
+  grid-template-columns: repeat(2, 1fr);
+}
+.stats.four li:nth-child(n + 3) {
+  border-top: 1px solid rgb(232 210 136 / 0.3);
+}
+.stats.four li:nth-child(3) {
+  border-inline-start: 0;
+}
+.prose.cols {
+  columns: 2 24rem;
+  column-gap: 3rem;
+}
+.prose.cols p {
+  max-width: none;
+}
+.wide img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border: 2px solid var(--gold);
+}
+.card details {
+  margin-top: 0.8rem;
+}
+.card summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--nile-deep);
+}
+.card summary:hover {
+  color: var(--crimson);
+}
+.card details p {
+  margin: 0.7rem 0 0;
+  font-size: 0.97rem;
+}
+.milestone {
+  position: relative;
+  padding-block: clamp(3rem, 6vw, 4.75rem);
+  color: #fff;
+  background: var(--tile), linear-gradient(145deg, #0b4f4f 0%, #07393b 55%, #052627 100%);
+  border-block: 3px solid var(--gold);
+}
+.milestone.emerald {
+  background: var(--islamic-geo), linear-gradient(145deg, #0f5f54 0%, #093f3b 58%, #062826 100%);
+}
+.milestone .kicker {
+  color: var(--gold-light);
+  margin-bottom: 0.4rem;
+}
+.milestone h2 {
+  color: #fff;
+  font-size: clamp(1.75rem, 3.6vw, 2.5rem);
+  margin-bottom: 0.75rem;
+}
+.milestone .lead {
+  color: #dcebe6;
+  max-width: 48rem;
+  margin-bottom: 1.75rem;
+}
+.milestone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.milestone-grid li {
+  padding: 1.25rem 1.3rem;
+  border: 1px solid rgb(232 210 136 / 0.32);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--r);
+  background: rgb(6 36 36 / 0.55);
+  backdrop-filter: blur(4px);
+}
+.milestone-grid time,
+.milestone-grid .m-date {
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  padding: 0.1rem 0.65rem;
+  border-radius: 999px;
+  background: rgb(198 156 56 / 0.2);
+  border: 1px solid rgb(232 210 136 / 0.45);
+  color: var(--gold-light);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.milestone-grid h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 0.35rem;
+}
+.milestone-grid p {
+  margin: 0;
+  color: #d3e5e0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+.transition {
+  background: var(--tile), linear-gradient(180deg, #07383a, #052526);
+  border-block: 2px solid var(--gold);
+}
+.band-text {
+  position: relative;
+  max-width: 50rem;
+  margin: 0;
+  font: 600 clamp(1.25rem, 2.6vw, 1.7rem)/1.75 var(--display);
+  color: #fff;
+}
+.keyline li {
+  background: var(--nile-deep);
+}
+.keyline .o {
+  background: #0f5c53;
+}
+.keyline b {
+  color: #fff;
+}
+.closing {
+  text-align: center;
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+.closing .lead {
+  max-width: 46rem;
+  margin-inline: auto;
+  margin-bottom: 1.5rem;
+}
+.closing .statement {
+  max-width: 44rem;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+  font-family: var(--display);
+  font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+  color: var(--nile-deep);
+}
+.site-footer {
+  background: var(--tile) repeat-x top / auto 10px, linear-gradient(180deg, #083434, var(--night));
+  border-top: 1px solid var(--gold);
+}
+.keyline.six {
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 3rem;
+}
+#fatimid .card {
+  border-top-color: var(--gold);
+}
+#ayyubid .card {
+  border-top-color: var(--crimson);
+}
+#fatimid .grid.pair,
+#ayyubid .grid.pair {
+  margin-top: 2.5rem;
+}
+.era-note {
+  margin-top: 2.5rem;
+  padding: 1.5rem 1.75rem;
+  background: linear-gradient(180deg, #ffffff, var(--paper));
+  border: 1px solid var(--line);
+  border-inline-start: 5px solid var(--nile);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+.era-note h3 {
+  color: var(--nile-deep);
+  margin-bottom: 0.5rem;
+}
+.era-note p {
+  margin: 0;
+}
+@media (max-width: 1000px) {
+  .keyline.six {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 480px) {
+  .keyline.six {
+    grid-template-columns: 1fr;
+  }
+}
